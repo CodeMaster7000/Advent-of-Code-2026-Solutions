@@ -29,7 +29,7 @@ long long countSquares(const vector<string>&grid,bool rotated){
     return count;
 }
 int main(){
-    ifstream file("input_03.in");
+    ifstream file("input_03.txt");
     vector<string>grid;
     string line;
     while(getline(file,line)){
