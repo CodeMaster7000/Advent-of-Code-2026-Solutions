@@ -1,4 +1,12 @@
-echo "*.in" >> .gitignore
-git rm --cached "*.in" 2>/dev/null || true
-git add .gitignore
-git commit -m "Ignore .in puzzle input files"
+input_01.in
+input_02.in
+input_03.txt
+input_04.in
+input_05.in
+input_06.in
+input_07.in
+input_08.in
+input_09.in
+input_10.in
+input_11.in
+input_12.in
