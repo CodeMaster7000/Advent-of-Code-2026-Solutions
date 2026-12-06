@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 int main(){
-ifstream in("input_05.in");
+ifstream in("input_06.in");
 map<int,vector<int>>g;
 for(string l;getline(in,l);){
 for(char&c:l)if(c=='-'||c==',')c=' ';
